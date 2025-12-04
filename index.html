@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adjei Emmanuel | Cybersecurity & IT Support Specialist</title>
+    <meta name="description" content="Portfolio of Adjei Emmanuel, a Cybersecurity & IT Support Specialist skilled in SOC, networking, Splunk, Python automation, and defensive security.">
+    <meta name="keywords" content="Cybersecurity, IT Support, SOC Analyst, Splunk, Python, Network Security, Adjei Emmanuel">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS Variables for Theme */
+        :root {
+            --primary-bg: #0d1117;
+            --secondary-bg: #161b22;
+            --card-bg: #1c2128;
+            --text-primary: #f0f6fc;
+            --text-secondary: #8b949e;
+            --accent-blue: #2ea6ff;
+            --accent-purple: #bd66ff;
+            --success: #3fb950;
+            --warning: #d29922;
+            --danger: #f85149;
+            --border-color: #30363d;
+            
+            --font-primary: 'Inter', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            
+            --transition: all 0.3s ease;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            --shadow-hover: 0 15px 40px rgba(46, 166, 255, 0.1);
+        }
+        
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-primary);
+            background-color: var(--primary-bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-purple));
+            border-radius: 2px;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--text-secondary);
+        }
+        
+        a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        a:hover {
+            color: var(--accent-purple);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            margin: 0 auto;
+        }
+        
+        .section-title h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: var(--font-primary);
+            font-size: 0.9rem;
+        }
+        
+        .btn-primary {
+            background-color: var(--accent-blue);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #1e90e6;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--accent-blue);
+            border: 2px solid var(--accent-blue);
+        }
+        
+        .btn-secondary:hover {
+            background-color: rgba(46, 166, 255, 0.1);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(13, 17, 23, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+        
+        header.scrolled {
+            padding: 15px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo i {
+            color: var(--accent-blue);
+            margin-right: 10px;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 40px;
+        }
+        
+        .nav-links a {
+            color: var(--text-secondary);
+            font-weight: 500;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-blue);
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        #hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 100px;
+        }
+        
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.3;
+        }
+        
+        .matrix-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(46, 166, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(46, 166, 255, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: matrixMove 20s linear infinite;
+        }
+        
+        @keyframes matrixMove {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(50px); }
+        }
+        
+        .hero-content {
+            max-width: 800px;
+        }
+        
+        .hero-subtitle {
+            font-family: var(--font-mono);
+            color: var(--accent-blue);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        
+        .hero-title {
+            font-size: 1.8rem;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+        }
+        
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .typing-cursor {
+            display: inline-block;
+            width: 3px;
+            height: 50px;
+            background-color: var(--accent-blue);
+            animation: blink 1s infinite;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .about-visual {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .cyber-icon {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            animation: pulse 4s infinite alternate;
+        }
+        
+        .cyber-icon::before {
+            content: '';
+            position: absolute;
+            width: 90%;
+            height: 90%;
+            background-color: var(--card-bg);
+            border-radius: 50%;
+        }
+        
+        .cyber-icon i {
+            position: relative;
+            z-index: 1;
+            font-size: 5rem;
+            color: var(--accent-blue);
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 20px rgba(46, 166, 255, 0.5); }
+            100% { transform: scale(1.05); box-shadow: 0 0 40px rgba(189, 102, 255, 0.5); }
+        }
+        
+        .soft-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .skill-tag {
+            padding: 8px 16px;
+            background-color: rgba(46, 166, 255, 0.1);
+            border: 1px solid var(--accent-blue);
+            border-radius: 30px;
+            font-size: 0.9rem;
+            color: var(--accent-blue);
+        }
+        
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .skill-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 30px;
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--accent-blue);
+        }
+        
+        .skill-icon {
+            font-size: 2.5rem;
+            color: var(--accent-blue);
+            margin-bottom: 20px;
+        }
+        
+        .skill-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill-item {
+            padding: 6px 12px;
+            background-color: rgba(46, 166, 255, 0.1);
+            border-radius: 4px;
+            font-size: 0.9rem;
+            color: var(--accent-blue);
+        }
+        
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--accent-blue);
+        }
+        
+        .project-header {
+            padding: 25px 25px 15px;
+        }
+        
+        .project-number {
+            font-family: var(--font-mono);
+            font-size: 0.9rem;
+            color: var(--accent-blue);
+            margin-bottom: 10px;
+        }
+        
+        .project-body {
+            padding: 0 25px 20px;
+        }
+        
+        .project-tools {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .tool-tag {
+            padding: 4px 10px;
+            background-color: rgba(189, 102, 255, 0.1);
+            border-radius: 4px;
+            font-size: 0.8rem;
+            color: var(--accent-purple);
+            font-family: var(--font-mono);
+        }
+        
+        .project-footer {
+            padding: 20px 25px;
+            background-color: rgba(0, 0, 0, 0.2);
+            border-top: 1px solid var(--border-color);
+        }
+        
+        .project-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        
+        .modal-content {
+            background-color: var(--card-bg);
+            max-width: 800px;
+            margin: 50px auto;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--accent-blue);
+            position: relative;
+        }
+        
+        .modal-header {
+            padding: 25px;
+            background-color: rgba(46, 166, 255, 0.1);
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-body {
+            padding: 30px;
+        }
+        
+        .modal-close {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .modal-close:hover {
+            color: var(--danger);
+        }
+        
+        .modal-detail {
+            margin-bottom: 25px;
+        }
+        
+        .modal-detail h4 {
+            color: var(--accent-blue);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        /* Certifications Section */
+        .certs-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .certs-timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .certs-timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--accent-blue), var(--accent-purple));
+        }
+        
+        .cert-item {
+            position: relative;
+            margin-bottom: 40px;
+            padding-left: 30px;
+        }
+        
+        .cert-item::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--accent-blue);
+            border: 3px solid var(--primary-bg);
+        }
+        
+        .cert-title {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        
+        .cert-org {
+            color: var(--accent-blue);
+            font-weight: 500;
+        }
+        
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(46, 166, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.2rem;
+            color: var(--accent-blue);
+        }
+        
+        .contact-form .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 15px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            color: var(--text-primary);
+            font-family: var(--font-primary);
+            transition: var(--transition);
+        }
+        
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 0 3px rgba(46, 166, 255, 0.1);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary-bg);
+            padding: 40px 0;
+            border-top: 1px solid var(--border-color);
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .footer-links a {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-blue);
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 { font-size: 3rem; }
+            h2 { font-size: 2.2rem; }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--secondary-bg);
+                flex-direction: column;
+                align-items: center;
+                padding: 30px 0;
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                box-shadow: var(--shadow);
+                border-bottom: 1px solid var(--border-color);
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            
+            section {
+                padding: 70px 0;
+            }
+            
+            .cyber-icon {
+                width: 200px;
+                height: 200px;
+            }
+            
+            .cyber-icon i {
+                font-size: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i> Adjei Emmanuel
+                </div>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-bg">
+            <div class="matrix-bg"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-subtitle">Welcome to the terminal of</div>
+                <h1>ADJEI EMMANUEL<span class="typing-cursor"></span></h1>
+                <div class="hero-title">Cybersecurity & IT Support Specialist | SOC, Networking, and Defensive Security</div>
+                <p>I detect, defend, automate, and maintain secure systems. My focus is on building resilient digital defenses, ensuring operational integrity, and applying systematic problem-solving to cybersecurity challenges.</p>
+                
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About the Specialist</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-visual">
+                    <div class="cyber-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <p>My passion lies in building resilient digital defenses and ensuring operational integrity. I approach cybersecurity not just as a technical field, but as a critical practice in risk management and trust-building.</p>
+                    
+                    <p>My background provides a unique lens, emphasizing process, safety, and systematic problem-solving—directly applicable to managing IT infrastructure and security incidents.</p>
+                    
+                    <h3>Soft Skills</h3>
+                    <div class="soft-skills">
+                        <div class="skill-tag">Clear Communication</div>
+                        <div class="skill-tag">Systematic Troubleshooting</div>
+                        <div class="skill-tag">Team Collaboration</div>
+                        <div class="skill-tag">Process-Oriented</div>
+                        <div class="skill-tag">Analytical Thinking</div>
+                        <div class="skill-tag">Attention to Detail</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Core Competencies & Arsenal</h2>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Network Security</div>
+                        <div class="skill-item">SIEM Monitoring (Splunk)</div>
+                        <div class="skill-item">Incident Response</div>
+                        <div class="skill-item">Log Analysis</div>
+                        <div class="skill-item">Threat Intelligence</div>
+                        <div class="skill-item">Vulnerability Scanning</div>
+                        <div class="skill-item">Web Security</div>
+                        <div class="skill-item">Pentesting Basics</div>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>IT & Systems Support</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Windows/Linux Admin</div>
+                        <div class="skill-item">Active Directory</div>
+                        <div class="skill-item">DNS / DHCP</div>
+                        <div class="skill-item">Group Policy</div>
+                        <div class="skill-item">Hardware Troubleshooting</div>
+                        <div class="skill-item">Ticketing Systems</div>
+                        <div class="skill-item">Customer Support</div>
+                        <div class="skill-item">Bash & PowerShell</div>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Tool Proficiency</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Splunk</div>
+                        <div class="skill-item">Wireshark</div>
+                        <div class="skill-item">Nmap</div>
+                        <div class="skill-item">Burp Suite</div>
+                        <div class="skill-item">Metasploit</div>
+                        <div class="skill-item">Kali Linux</div>
+                        <div class="skill-item">Cisco Packet Tracer</div>
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">Git & GitHub</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Hands-On Projects & Simulations</h2>
+            </div>
+            
+            <div class="projects-grid" id="projects-container">
+                <!-- Projects will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div id="project-modals">
+        <!-- Modals will be populated by JavaScript -->
+    </div>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <div class="container">
+            <div class="section-title">
+                <h2>Credentials & Continuous Learning</h2>
+            </div>
+            
+            <div class="certs-container">
+                <div class="certs-timeline">
+                    <div class="cert-item">
+                        <div class="cert-title">Google Cybersecurity Professional Certificate</div>
+                        <div class="cert-org">Google</div>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <div class="cert-title">CompTIA A+</div>
+                        <div class="cert-org">CBT Nuggets</div>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <div class="cert-title">CCNA</div>
+                        <div class="cert-org">Bright Future Institute, Dubai</div>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <div class="cert-title">Google IT Support Professional Certificate</div>
+                        <div class="cert-org">Coursera + Udemy</div>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <div class="cert-title">Practical Security Labs</div>
+                        <div class="cert-org">TryHackMe & HackTheBox</div>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <div class="cert-title">Supply Chain Management</div>
+                        <div class="cert-org">Rutgers Business School</div>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <div class="cert-title">IOSH Managing Safely</div>
+                        <div class="cert-org">IOSH</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Initiate Connection</h2>
+            </div>
+            
+            <p style="text-align: center; margin-bottom: 50px;">Open to discussing roles in SOC, IT Support, and defensive security.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">Email</div>
+                            <a href="mailto:adjeiemmanuel3800@gmail.com">adjeiemmanuel3800@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">LinkedIn</div>
+                            <a href="https://www.linkedin.com/in/adjei-emmanuel-7629a9204/" target="_blank">linkedin.com/in/adjei-emmanuel</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">GitHub</div>
+                            <a href="https://github.com/adjeiemmanuel3800/" target="_blank">github.com/adjeiemmanuel3800</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="Job Inquiry">Job Inquiry</option>
+                                <option value="Project Discussion">Project Discussion</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Secure Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    © 2025 Adjei Emmanuel. All systems secured.
+                </div>
+                
+                <div class="footer-links">
+                    <a href="https://github.com/adjeiemmanuel3800/" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/adjei-emmanuel-7629a9204/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:adjeiemmanuel3800@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Project Data
+        const projects = [
+            {
+                id: 1,
+                title: "IT Support Ticketing System Simulation",
+                brief: "Designed and documented a full ITIL-aligned ticketing workflow for technical support scenarios.",
+                tools: ["Service Desk", "Documentation", "ITIL", "Workflow"],
+                problem: "Lack of practical experience with standard IT service management (ITSM) workflows and ticketing systems commonly used in enterprise environments.",
+                solution: "Built a simulated ticketing environment with categorized priorities (Low, Medium, High, Critical), defined SLAs, and documented resolution steps for common issues including password resets, hardware faults, and software access requests.",
+                toolsUsed: "Lucidchart (for workflow diagrams), Confluence-style documentation, Excel for tracking.",
+                outcome: "Demonstrated understanding of the end-to-end ticket lifecycle from user submission to resolution and closure, highlighting organizational, documentation, and communication skills essential for IT support roles."
+            },
+            {
+                id: 2,
+                title: "Active Directory Lab",
+                brief: "Configured a Windows Server environment with AD DS, user/group management, and Group Policy Objects.",
+                tools: ["Windows Server", "Active Directory", "Group Policy", "PowerShell"],
+                problem: "Needed hands-on experience with enterprise identity and access management systems, specifically Microsoft Active Directory.",
+                solution: "Deployed a Windows Server 2019 VM, installed Active Directory Domain Services, created organizational units (OUs), users, security groups, and implemented Group Policy Objects (GPOs) for password policies, login restrictions, and software deployment.",
+                toolsUsed: "VirtualBox/VMware, Windows Server 2019, PowerShell for automation.",
+                outcome: "Gained practical understanding of AD architecture, user lifecycle management, and how GPOs enforce security policies across a Windows domain network."
+            },
+            {
+                id: 3,
+                title: "Python Port Scanner",
+                brief: "Built a multi-threaded network scanner with service detection and output reporting capabilities.",
+                tools: ["Python", "Sockets", "Multithreading", "Networking"],
+                problem: "Understanding network reconnaissance techniques and how port scanning works at the protocol level.",
+                solution: "Developed a Python tool using sockets library that scans IP ranges, identifies open ports, attempts service detection via banner grabbing, and exports results to a formatted text file. Implemented multi-threading for performance.",
+                toolsUsed: "Python 3, socket library, threading, argparse for CLI.",
+                outcome: "Deepened understanding of TCP/IP handshakes, common ports/services, and ethical scanning methodologies. The tool can be used for personal lab environment security assessments."
+            },
+            {
+                id: 4,
+                title: "SIEM Project: Splunk Dashboard",
+                brief: "Created a security monitoring dashboard in Splunk to visualize and analyze log data.",
+                tools: ["Splunk", "SIEM", "Log Analysis", "Dashboards"],
+                problem: "Security teams need centralized visibility into security events across various systems to detect anomalies and potential threats.",
+                solution: "Imported sample security logs into Splunk, created structured searches to identify failed login attempts, unusual outbound traffic, and privilege escalation events. Built visual dashboards with charts, graphs, and alert panels.",
+                toolsUsed: "Splunk Enterprise (free version), sample log datasets, SPL (Search Processing Language).",
+                outcome: "Developed skills in log parsing, correlation search creation, and dashboard design for security monitoring—key competencies for SOC analyst roles."
+            },
+            {
+                id: 5,
+                title: "Wireshark Packet Analysis",
+                brief: "Captured and analyzed network traffic to identify protocols, anomalies, and potential security issues.",
+                tools: ["Wireshark", "Packet Analysis", "Networking", "TCP/IP"],
+                problem: "Troubleshooting network issues and identifying malicious traffic requires deep understanding of packet-level communications.",
+                solution: "Performed live packet captures in controlled lab environment, applied display filters to isolate specific traffic types (HTTP, DNS, ARP), analyzed TCP streams for data exfiltration patterns, and identified anomalous packets indicative of scanning or attack attempts.",
+                toolsUsed: "Wireshark, tcpdump, custom lab network with simulated attack traffic.",
+                outcome: "Gained ability to read and interpret packet headers, follow TCP conversations, and use Wireshark's advanced features for network forensics and troubleshooting."
+            },
+            {
+                id: 6,
+                title: "Web Security Mini Lab",
+                brief: "Analyzed HTTP methods, headers, status codes and practiced basic web vulnerability testing.",
+                tools: ["HTTP", "Web Security", "Burp Suite", "OWASP"],
+                problem: "Web applications are common attack vectors; understanding HTTP protocol and common web vulnerabilities is essential.",
+                solution: "Set up a local vulnerable web app (OWASP Juice Shop), intercepted traffic with Burp Suite, manipulated HTTP requests (GET/POST), analyzed headers and cookies, and practiced identifying common issues like information disclosure, IDOR, and XSS.",
+                toolsUsed: "Burp Suite Community, OWASP Juice Shop, browser developer tools.",
+                outcome: "Practical experience with web protocol analysis and introductory vulnerability assessment methodology for web applications."
+            },
+            {
+                id: 7,
+                title: "Linux Server Hardening",
+                brief: "Applied security best practices to harden a Linux server against common attack vectors.",
+                tools: ["Linux", "SSH", "Firewall", "Security Hardening"],
+                problem: "Default Linux installations often have unnecessary services and permissive configurations that increase attack surface.",
+                solution: "Configured SSH with key-based authentication and disabled root login, implemented iptables/nftables firewall rules, removed unnecessary packages and services, set up automatic security updates, configured file permissions and audit logging.",
+                toolsUsed: "Ubuntu Server, iptables, fail2ban, Lynis security auditing tool.",
+                outcome: "Developed checklist-based approach to Linux server hardening that can be applied to production environments to reduce security risks."
+            },
+            {
+                id: 8,
+                title: "Gobuster Directory Discovery",
+                brief: "Used Gobuster to discover hidden directories and files on web servers as part of reconnaissance.",
+                tools: ["Gobuster", "Reconnaissance", "Web", "Kali Linux"],
+                problem: "Attackers often seek hidden resources on web servers that may contain sensitive information or administrative interfaces.",
+                solution: "Utilized Gobuster with different wordlists to brute-force directory and file names on target web applications, analyzed results for interesting findings (admin panels, backup files, configuration files), and documented findings for further investigation.",
+                toolsUsed: "Kali Linux, Gobuster, SecLists wordlists, custom scripts for result parsing.",
+                outcome: "Hands-on experience with web reconnaissance tools and methodology, understanding of how proper web server configuration can limit information disclosure."
+            },
+            {
+                id: 9,
+                title: "Incident Response Case Study",
+                brief: "Simulated a 6-phase incident response process for a ransomware attack scenario.",
+                tools: ["Incident Response", "Forensics", "Documentation", "DFIR"],
+                problem: "Organizations need structured processes to handle security incidents efficiently and minimize damage.",
+                solution: "Followed NIST IR framework: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned. Documented each phase with appropriate actions: isolating infected systems, preserving evidence, identifying IoCs, restoring from backups, and implementing preventive measures.",
+                toolsUsed: "Incident response plan templates, forensic tools (Autopsy, FTK Imager), documentation templates.",
+                outcome: "Comprehensive understanding of incident response lifecycle and ability to apply structured methodology to security incidents."
+            },
+            {
+                id: 10,
+                title: "Cisco Switch CLI Simulator",
+                brief: "Built a Python CLI simulator to practice Cisco switch configuration commands and exam-style tasks.",
+                tools: ["Python", "Cisco CLI", "Networking", "Automation"],
+                problem: "Practicing Cisco IOS commands outside of physical equipment or expensive simulation software.",
+                solution: "Developed a Python application that simulates basic Cisco switch CLI, allowing practice of configuration commands (VLAN setup, port security, SSH configuration) with simulated output. Includes exam-style scenarios with specific configuration objectives.",
+                toolsUsed: "Python, cmd module for CLI, regex for command parsing, JSON for configuration storage.",
+                outcome: "Reinforced Cisco networking concepts and CLI command syntax through interactive practice, valuable for CCNA preparation and network administration skills."
+            }
+        ];
+
+        // DOM Elements
+        const projectsContainer = document.getElementById('projects-container');
+        const projectModalsContainer = document.getElementById('project-modals');
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        const header = document.getElementById('header');
+        const contactForm = document.getElementById('contactForm');
+
+        // Initialize Projects
+        function initializeProjects() {
+            // Clear containers
+            projectsContainer.innerHTML = '';
+            projectModalsContainer.innerHTML = '';
+            
+            // Create project cards and modals
+            projects.forEach(project => {
+                // Create project card
+                const projectCard = document.createElement('div');
+                projectCard.className = 'project-card';
+                projectCard.setAttribute('data-project', project.id);
+                
+                projectCard.innerHTML = `
+                    <div class="project-header">
+                        <div class="project-number">PROJECT ${project.id.toString().padStart(2, '0')}</div>
+                        <h3>${project.title}</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>${project.brief}</p>
+                        <div class="project-tools">
+                            ${project.tools.map(tool => `<span class="tool-tag">${tool}</span>`).join('')}
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <button class="btn btn-secondary view-project-btn" data-project="${project.id}">View Details</button>
+                    </div>
+                `;
+                
+                projectsContainer.appendChild(projectCard);
+                
+                // Create project modal
+                const projectModal = document.createElement('div');
+                projectModal.className = 'project-modal';
+                projectModal.id = `modal-${project.id}`;
+                
+                projectModal.innerHTML = `
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>${project.title}</h3>
+                            <div class="modal-close" data-modal="${project.id}">&times;</div>
+                        </div>
+                        <div class="modal-body">
+                            <div class="modal-detail">
+                                <h4>Problem Statement</h4>
+                                <p>${project.problem}</p>
+                            </div>
+                            
+                            <div class="modal-detail">
+                                <h4>Solution / What I Built</h4>
+                                <p>${project.solution}</p>
+                            </div>
+                            
+                            <div class="modal-detail">
+                                <h4>Tools & Technologies Used</h4>
+                                <p>${project.toolsUsed}</p>
+                            </div>
+                            
+                            <div class="modal-detail">
+                                <h4>Outcome & Impact</h4>
+                                <p>${project.outcome}</p>
+                            </div>
+                            
+                            <div class="project-tools" style="margin-top: 30px;">
+                                ${project.tools.map(tool => `<span class="tool-tag">${tool}</span>`).join('')}
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                projectModalsContainer.appendChild(projectModal);
+            });
+            
+            // Add event listeners to project buttons
+            document.querySelectorAll('.view-project-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const projectId = this.getAttribute('data-project');
+                    openModal(projectId);
+                });
+            });
+            
+            // Add event listeners to modal close buttons
+            document.querySelectorAll('.modal-close').forEach(button => {
+                button.addEventListener('click', function() {
+                    const modalId = this.getAttribute('data-modal');
+                    closeModal(modalId);
+                });
+            });
+            
+            // Close modal when clicking outside content
+            document.querySelectorAll('.project-modal').forEach(modal => {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        const modalId = this.id.replace('modal-', '');
+                        closeModal(modalId);
+                    }
+                });
+            });
+        }
+        
+        // Modal Functions
+        function openModal(projectId) {
+            const modal = document.getElementById(`modal-${projectId}`);
+            if (modal) {
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+        
+        function closeModal(projectId) {
+            const modal = document.getElementById(`modal-${projectId}`);
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+        
+        // Mobile Menu Toggle
+        mobileMenuBtn.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+            this.querySelector('i').classList.toggle('fa-bars');
+            this.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Contact form submission
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // In a real implementation, you would send this data to a server
+            // For demo purposes, we'll just show an alert
+            alert(`Thank you, ${name}! Your message has been sent. I'll get back to you at ${email} as soon as possible.`);
+            
+            // Reset form
+            contactForm.reset();
+        });
+        
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                document.querySelectorAll('.project-modal').forEach(modal => {
+                    if (modal.style.display === 'block') {
+                        const modalId = modal.id.replace('modal-', '');
+                        closeModal(modalId);
+                    }
+                });
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeProjects();
+            
+            // Add typing animation to hero title
+            const heroTitle = document.querySelector('h1');
+            const originalText = heroTitle.textContent;
+            heroTitle.innerHTML = originalText.replace('ADJEI EMMANUEL', '<span id="typing-text">ADJEI EMMANUEL</span>') + '<span class="typing-cursor"></span>';
+            
+            // Simple typing effect
+            const typingText = document.getElementById('typing-text');
+            if (typingText) {
+                const text = 'ADJEI EMMANUEL';
+                typingText.textContent = '';
+                
+                let i = 0;
+                const typeWriter = () => {
+                    if (i < text.length) {
+                        typingText.textContent += text.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, 100);
+                    }
+                };
+                
+                // Start typing after a short delay
+                setTimeout(typeWriter, 500);
+            }
+        });
+    </script>
+</body>
+</html>
